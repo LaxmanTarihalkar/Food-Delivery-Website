@@ -4,6 +4,7 @@
     padding: 0;
     box-sizing: border-box;
     font-family: "Roboto Condensed", sans-serif;
+    border: .1rem solid red;
 }
 
 :root{
@@ -51,6 +52,12 @@ li{
     padding-inline: 1.5rem;
 }
 
+img{
+    max-width: 100%;
+    height: auto;
+    margin: auto;
+    display: block;
+}
 
 /* Header Styling */
 
@@ -109,7 +116,13 @@ li{
 }
 /* section styling */
 
-
+.hero-section{
+    min-height: calc(100vh - 14vh);
+}
+.content,
+.image-container{
+    flex: 1;
+}
 
 /* footer styling */
 
