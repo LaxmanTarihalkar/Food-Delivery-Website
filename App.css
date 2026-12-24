@@ -247,9 +247,28 @@ h4{
 
 
 /* section 3 styling */
+ .swiper {
+        width: 100%;
+        height: 100%;
+      }
 
+.profile{
+    width: 4rem;
+    aspect-ratio: 1;
+   border-radius: 100vh;
+   overflow: hidden;
 
+}
 
+.profile img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.review-container{
+  background-color: red;
+}
 
 
 /* footer styling */

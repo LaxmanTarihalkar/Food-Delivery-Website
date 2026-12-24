@@ -8,7 +8,9 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
         integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
         crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
     <link rel="stylesheet" href="App.css">
+    <script src="main.js"></script>
 </head>
 
 <body>
@@ -173,7 +175,7 @@
         </section>
 
         <!-- section three =33 -->
-         <section>
+        <section>
             <div class="wrapper p-top flex gap-3">
 
                 <div class="image-container">
@@ -182,9 +184,36 @@
                 <div class="content">
                     <h5>Our reviews</h5>
                     <h2>What they say?</h2>
+
+                    <div class="review-container">
+                        <!-- Swiper -->
+                        <div class="swiper mySwiper">
+                            <div class="swiper-wrapper">
+                                <div class="flex gap-2">
+                                    <div class="profile">
+                                        <img src="images/profile1.jpeg" alt="">
+                                    </div>
+                                    <div>
+                                        <h4>Laxman Tarihalkar</h4>
+                                        <div>
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                                <p>Foodies is the best.Besides the many delicess
+                                    the services is also good ,especilly very good delivery
+                                    i highly recommand Foodies to you.
+                                </p>
+                                <div class="swiper-button-next"></div>
+                                <div class="swiper-button-prev"></div>
+                            </div>
+                        </div>
+                    </div>
                 </div>
-            </div>
-         </section>
+        </section>
     </main>
 
     <!-- Footer section -->
@@ -192,6 +221,9 @@
     <footer>
 
     </footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
 
 </body>
 
